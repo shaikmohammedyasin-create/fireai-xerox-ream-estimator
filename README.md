@@ -48,4 +48,4 @@ The `time` and `wait_min` fields remain blank because those values were not writ
 
 ## Demo recording
 
-Add the actual screen-recording URL here if a recording is made. No recording link is included in this package.
+- [3-minute screen recording](https://drive.google.com/file/d/1BOV3TEzD0CVYhNiB7M9jdwQw7wQLDQMG/view?usp=drivesdk)
