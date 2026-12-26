@@ -1,27 +1,35 @@
-# Fieldwork Notes — Xerox Shop Visit
+# Fieldwork Notes — Sri Lakshmi Xerox
 
-- **Date & Time:** Thursday, Dec 24, 2026, 6:27 PM – 6:55 PM IST (28 minutes on-site)
-- **Shop Name & Location:** Sri Lakshmi Xerox, D:no 2-25 264, Kundula Rd, Brindavan Gardens, Guntur, Andhra Pradesh 522006 (Lat 16.31288°, Long 80.42015°)
-- **Person Spoke To:** Sri Lakshmi
-- **Role:** [FILL IN — Owner / Operator]
-- **Equipment Observed:** Canon imageRUNNER ADVANCE multifunction copier/printer, desktop PC behind counter, wall-mounted PhonePe QR code for instant UPI payments.
+## Visit details
 
-## Photos (2 timestamped GPS Map Camera photos)
-- ![Shop rush at 6:27 PM IST](photos/photo1_shop_rush_1827.jpg) — Real customers at the counter next to the Canon copier (Thu, 24/12/2026 06:27 PM IST, Brindavan Gardens, Guntur; taken from behind for customer privacy).
-- ![Canon imageRUNNER ADVANCE at 6:55 PM IST](photos/photo2_canon_machine_1855.jpg) — Close-up of the Canon imageRUNNER ADVANCE touchscreen machine at the end of the 28-minute visit (Thu, 24/12/2026 06:55 PM IST).
+- **Business:** Sri Lakshmi Xerox
+- **Location recorded:** D:no:2-25 264, Kundula Rd, Brindavan Gardens, Guntur, Andhra Pradesh 522006
+- **Person spoken to:** Sri Lakshmi, operator
+- **Visit date:** 24 December 2026
+- **Visit photographs:** `photo1_shop_rush_1827.jpg` (18:27 IST) and `photo2_canon_machine_1855.jpg` (18:55 IST)
+- **Transaction sheet:** `handwritten_log_1830_1930.jpg`, headed 6:30 PM–7:30 PM; 20 numbered jobs
 
-## Conversation Notes
-**3 things they actually said (in their words):**
-1. "[FILL IN — Quote 1: how they decide when to reorder A4 paper reams]"
-2. "[FILL IN — Quote 2: their busiest rush time or day of week]"
-3. "[FILL IN — Quote 3: what happens when paper runs low / jams / prices change]"
+## Information shared by the operator
 
-**1 thing that surprised me:**
-- [FILL IN — something you assumed wrong before talking to them]
+- **A4 stock:** approximately 250–300 sheets, or about 0.5–0.6 of a 500-sheet ream. This was an estimate; the stack was not counted during the visit.
+- **Restocking:** the operator goes to the supplier and brings paper back. The supplier does not deliver. The duration of the trip was not measured.
+- **Opening hours:** 9:00 AM–12:00 PM and 6:00 PM–9:00 PM, six hours in total.
+- **Busy period:** the operator identified 6:00 PM–9:00 PM as the busiest period, particularly after colleges and schools close. B&W photocopies and binding work were mentioned.
 
-**What changed in my plan because of this conversation:**
-- [FILL IN — e.g., adjusted lead days, sheet wastage factor, or peak window definition]
+## Transaction recording
 
-## How I Collected `data.csv`
-- Sat at the shop from 6:27 PM to 6:55 PM IST on Thursday, Dec 24, 2026, observing real walk-in print/copy jobs.
-- [FILL IN — add 1–2 lines describing how you noted timestamps, page counts, and prices, and any gaps/quirks observed.]
+I recorded 20 consecutive jobs on the handwritten sheet during the stated one-hour window and transcribed them into `data.csv`. The original wording is retained in the workbook's `handwritten_raw` column.
+
+The operator clarified three entries that were not clear enough from the first reading:
+
+- `SLX017`: five colour pages, Rs 50.
+- `SLX019`: seven photocopy pages with records/assignment binding, Rs 70 total.
+- `SLX020`: two B&W photocopy pages, Rs 2.
+
+The Rs 70 for `SLX019` is the total recorded job charge; the source does not separate the photocopy and binding components.
+
+## Data limitations
+
+The sheet gives a time range for the observation, not an individual timestamp for each job. It also does not record waiting time. The `time` and `wait_min` cells are therefore blank in the CSV and workbook.
+
+The stock quantity is approximate, the supplier pickup duration is unknown, and the sample covers only one evening hour. It cannot establish average daily paper use or a dependable reorder point. The current program reports the observed sheet count and makes those limits explicit instead of filling the gaps with assumptions.
