@@ -1,1 +1,21 @@
 job_id,time,job_type,pages_per_copy,copies,sided,price_rs,wait_min,notes
+SLX001,,Photocopy,1,1,Single-sided,1,,Photocopy (PC) x 1
+SLX002,,Photocopy,5,1,Double-sided,7.5,,PC x 5 Two sides (1.5 x 5)
+SLX003,,Photocopy,12,1,Single-sided,12,,PC x 12 assignment
+SLX004,,Other,1,1,NA,50,,PVC card (Voter ID) x 1
+SLX005,,Colour printing,4,1,Single-sided,20,,Color photocopy (PDF) x 4
+SLX006,,Colour printing,1,1,Single-sided,5,,Color photocopy (Hard copy) x 1
+SLX007,,Photocopy,13,1,Double-sided,19.5,,PC x 13 Two sides (1.5 x 13)
+SLX008,,Other,1,3,NA,150,,PVC card x 3 (ID cards)
+SLX009,,Photocopy,2,1,Single-sided,2,,B&W photocopy x 2
+SLX010,,Photocopy,1,1,Single-sided,1,,B&W photocopy x 1
+SLX011,,Photocopy,1,1,Single-sided,1,,B&W PC x 1
+SLX012,,Photocopy,1,1,Single-sided,1,,B&W PC x 1
+SLX013,,Photocopy,3,1,Single-sided,3,,B&W PC x 3
+SLX014,,Photocopy,1,1,Single-sided,1,,PC x 1
+SLX015,,Other,1,1,NA,50,,PVC card x 1 (Aadhaar)
+SLX016,,Colour printing,2,1,Single-sided,10,,PC (color) x 2
+SLX017,,Colour printing,5,1,Single-sided,50,,PC (color) x 5 (confirmed Rs 50)
+SLX018,,Photocopy,10,1,Single-sided,10,,PC x 10 Aadhaar xerox
+SLX019,,Photocopy,7,1,Single-sided,70,,PC x 7 records/assignment + binding (Rs 70 total)
+SLX020,,Photocopy,2,1,Single-sided,2,,PC x 2 B&W (confirmed Rs 2)
